@@ -1,0 +1,23 @@
+# 密钥与凭证
+config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# 行情数据缓存（可从接口重拉）
+data/
+
+# 运行日志与状态
+*.log
+*_log.txt
+state.json
+paper_equity.csv
+market_equity.csv
+
+# 图表产物
+*.png
+
+# 系统文件
+Thumbs.db
+.DS_Store
